@@ -1,0 +1,6 @@
+{
+  "name": "Eastlea Dental Clinic",
+  "description": "Gentle, modern family and cosmetic dental care in Eastlea, Harare, featuring interactive treatment scopes, verified patient reviews, and direct WhatsApp consultations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
